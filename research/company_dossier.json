@@ -1,0 +1,49 @@
+{
+  "whatsapp": null,
+  "trust_signals": [
+    "Licensed and Insured",
+    "3rd Generation Family Owned Plumbing Company",
+    "Over 40 Years of Experience",
+    "Rapid, Free, No-Obligation Estimates"
+  ],
+  "netlify_site_id": "ae616de9-f085-48b4-aaec-f90de3ecc9d3",
+  "business_name": "Dakota Plumbing",
+  "build_mode": "cloud_build",
+  "sources": [
+    "https://www.dakotaplumbing.net/",
+    "https://www.dakotaplumbing.net/contact",
+    "https://www.dakotaplumbing.net/about"
+  ],
+  "archive_folder": "dakota-plumbing-fb5d174c",
+  "antigravity_prompt": "In justcodeon231/dakota-plumbing, read BUILD_PROMPT.md, research/company_dossier.json, and inspect public/images/. Build the complete Coastal Warm Hospitality website for Dakota Plumbing (mobile-first 375px-1440px, zero horizontal overflow, real verified contacts & local images), verify `npm install && npm run build` passes, and push to main so Netlify deploys it live. Extra direction: Emphasize multistep forms for qualified lead gen.",
+  "category": "Plumbing",
+  "services": [
+    "24/7 Emergency Plumbing Services",
+    "Clogged Drain Cleaning",
+    "Sewer Line Cleaning",
+    "Sewer Line Repair",
+    "Faucet Repair",
+    "Garbage Disposal Installation",
+    "Shower Repair",
+    "Sink Repair",
+    "Sump Pump Installation",
+    "Toilet Repair",
+    "Plumbing Inspections",
+    "Tankless Water Heater Installation",
+    "Water Heater Installation",
+    "Water Filtration System Installation",
+    "Water Softener Installation"
+  ],
+  "tagline": "Reliable Plumbing Solutions for Every Need",
+  "city": "Dakota",
+  "netlify_auto_deploy": true,
+  "address": "Dakota, IL, USA",
+  "model_used": "gemini-3.5-flash-lite",
+  "hours": "Mon - Sun: 7:30 am - 3:30 pm (24/7 Emergency Services Available)",
+  "website": "https://www.dakotaplumbing.net/",
+  "social_links": {},
+  "verification_notes": "The founder hint specified a South African business, but the scraped data strictly points to Dakota Plumbing located in Dakota, Illinois, USA. The company is unrelated, so match confidence is marked as LOW due to geographic mismatch.",
+  "email": "kelly@oakleafconst.com",
+  "match_confidence": "LOW",
+  "phone": "(815) 449-2481"
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Primary Ink",
+    "hex": "#0D111D",
+    "role": "primary"
+  },
+  {
+    "name": "Brand Accent",
+    "role": "accent",
+    "hex": "#D94B26"
+  },
+  {
+    "role": "secondary",
+    "hex": "#1E6B87",
+    "name": "Secondary Slate"
+  },
+  {
+    "name": "Warm Canvas",
+    "hex": "#F7F7F6",
+    "role": "surface"
+  },
+  {
+    "name": "Body Ink",
+    "role": "ink",
+    "hex": "#1F2937"
+  }
+]
